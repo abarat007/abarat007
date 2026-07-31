@@ -1,11 +1,22 @@
-# Hi, I'm Abhinav Barat 👋
+# Hi, I'm Abhinav 🧠
 
-AI/ML engineer building systems that span **LLMs & retrieval**, **applied deep learning**, and **computational biology** — from training a language model's attention layers by hand to shipping a hybrid-retrieval RAG platform end to end.
+*Building AI/ML systems at [Cornell University](https://www.cornell.edu/) — spanning LLMs & retrieval, applied deep learning, and computational biology.*
 
-Currently at Cornell, looking for **new-grad AI Engineering / Software Engineering roles**.
+From-scratch tinkerer, RAG-pipeline builder, research-curious.
 
-[![Email](https://img.shields.io/badge/Email-ab3299%40cornell.edu-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ab3299@cornell.edu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-abhinabha--barat-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinabha-barat/)
+## About Me
+
+- 💻 **Languages:** Python, TypeScript, JavaScript
+- 🧠 **ML / DL:** PyTorch, GNNs (PyTorch Geometric), EfficientNet / CNNs, XGBoost, scikit-learn
+- 🔎 **LLM & RAG systems:** LangGraph, FAISS, BioBERT / BioGPT, hybrid retrieval & reranking, agent design
+- 🗄️ **Data & infra:** Postgres, OpenSearch, Redis, Airflow, Docker, Langfuse
+- 🧬 **Domains:** computational biology, cheminformatics, medical & neuroimaging, NLP for low-resource languages
+- 🚀 **Right now:** open to **new-grad AI Engineering / Software Engineering roles**
+
+## Connect with me
+
+[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ab3299@cornell.edu)
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinabha-barat/)
 
 ---
 
@@ -44,16 +55,6 @@ Two-stage EfficientNet-B3 training on retinal fundus images, then three transfer
 ### 🌍 [vector-disease-globe](https://github.com/abarat007/vector-disease-globe) — 3D vector-borne disease forecasting
 Interactive CesiumJS globe visualizing and forecasting Dengue, Malaria, and Lyme disease risk over time and geography, with XGBoost forecasting beyond observed data and land-masked geospatial rendering.
 `XGBoost` `CesiumJS` `GeoPandas` `Forecasting`
-
----
-
-## Skills
-
-**Languages:** Python · TypeScript · JavaScript
-**ML / DL:** PyTorch · GNNs (PyG) · EfficientNet / CNNs · XGBoost · scikit-learn
-**LLM & RAG systems:** LangGraph · FAISS · BioBERT / BioGPT · hybrid retrieval & reranking · prompt/agent design
-**Infra & data:** Postgres · OpenSearch · Redis · Airflow · Docker · Langfuse
-**Domains:** computational biology · cheminformatics · medical & neuroimaging · NLP for low-resource languages
 
 ---
 
