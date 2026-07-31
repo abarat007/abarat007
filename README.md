@@ -1,22 +1,22 @@
-# Hi, I'm Abhinav 🧠
+<h1>Hi, my name is Abhinav </h1>
 
-*Building AI/ML systems at [Cornell University](https://www.cornell.edu/) — spanning LLMs & retrieval, applied deep learning, and computational biology.*
+<p><em>I am majoring in Computer & Information Science (AI / ML) at <a href="https://www.cs.cornell.edu/">Cornell University</a>.</em></p>
+<p>AI+ML+Bio Enthusiast, AI-Agent Builder, Up-to-date on latest model updates.</p>
 
-From-scratch tinkerer, RAG-pipeline builder, research-curious.
+### About Me
+- 🖥️ **Coding languages**: Python, Java, Shell, SQL, MATLAB, HTML/CSS
+- ✨ **ML/AI**: PyTorch, TensorFlow, Hugging Face, LangChain, LangGraph, LangSmith, OpenAI API, LLM Fine-tuning, RAG, MLflow
+- ☁️ **Cloud & DevOps**: AWS, Docker, Microsoft Azure
+- 🚀 **Technologies**: Git, FastAPI, Slurm, Apache Airflow, MongoDB
 
-## About Me
+### Connect with me:
+[<img align="left" alt="abarat007 | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+[<img align="left" alt="abarat007 | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
 
-- 💻 **Languages:** Python, TypeScript, JavaScript
-- 🧠 **ML / DL:** PyTorch, GNNs (PyTorch Geometric), EfficientNet / CNNs, XGBoost, scikit-learn
-- 🔎 **LLM & RAG systems:** LangGraph, FAISS, BioBERT / BioGPT, hybrid retrieval & reranking, agent design
-- 🗄️ **Data & infra:** Postgres, OpenSearch, Redis, Airflow, Docker, Langfuse
-- 🧬 **Domains:** computational biology, cheminformatics, medical & neuroimaging, NLP for low-resource languages
-- 🚀 **Right now:** open to **new-grad AI Engineering / Software Engineering roles**
+<br/>
 
-## Connect with me
-
-[![Email](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ab3299@cornell.edu)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinabha-barat/)
+[instagram]: https://instagram.com/abhinav.barat
+[linkedin]: https://linkedin.com/in/abhinabha-barat
 
 ---
 
